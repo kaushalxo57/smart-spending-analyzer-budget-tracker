@@ -1,0 +1,8 @@
+from PIL import Image
+
+logo = Image.open("/Users/kaushal/Desktop/Blue Minimalist Financial Consulting Agency Logo.png")
+
+st.image(
+    logo,
+    width=70
+)
