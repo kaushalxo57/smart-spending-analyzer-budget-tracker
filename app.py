@@ -1,5 +1,4 @@
 import streamlit as st
-<<<<<<< HEAD
 import pandas as pd
 import plotly.express as px
 
@@ -17,15 +16,12 @@ from datetime import date
 # ==========================================
 # PAGE CONFIG
 # ==========================================
-=======
->>>>>>> 5f046bf06a15785e91bd12a6cc3c17e6d8daccb9
 
 st.set_page_config(
     page_title="Smart Spending Analyzer",
     page_icon="💰",
     layout="wide"
 )
-<<<<<<< HEAD
 if st.sidebar.button("🚪 Logout"):
     st.session_state.clear()
     st.rerun()
@@ -395,11 +391,3 @@ with right:
         st.info(
             "Start by adding your first expense."
         )
-=======
-
-st.title("💰 Smart Spending Analyzer & Budget Tracker")
-
-st.subheader("Track • Analyze • Save")
-
-st.write("Welcome to your personal finance dashboard.")
->>>>>>> 5f046bf06a15785e91bd12a6cc3c17e6d8daccb9
