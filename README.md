@@ -77,5 +77,8 @@ There are still several features I would like to add:
 ## About
 
 This is my first complete end-to-end project and an important milestone in my journey of learning software development and data analytics.
-
 I'm continuously improving it as I learn new concepts and technologies.
+
+## Live Demo
+
+🔗 https://kaushal-smart-spending-analyzer.streamlit.app/
