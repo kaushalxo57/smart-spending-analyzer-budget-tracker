@@ -1,4 +1,4 @@
-# 💰 Smart Spending Analyzer
+# Smart Spending Analyzer
 
 This is a personal finance tracking application that I built to improve my Python development skills and learn how real-world data applications are structured.
 
